@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steelhon Netflix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h1 class="logo">STEELHON</h1>
+      <span class="nav-label">Now Playing</span>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">현재 상영작</p>
+      <h2>극장에서 만나는 최신 영화</h2>
+      <p class="hero-description">
+        TMDB에서 제공하는 현재 상영 중인 영화 포스터와 제목을 한눈에 확인하세요.
+      </p>
+    </section>
+  </header>
+
+  <main class="content">
+    <div class="section-header">
+      <h2>지금 상영 중</h2>
+      <p id="statusMessage">영화 정보를 불러오는 중입니다...</p>
+    </div>
+
+    <section id="movieGrid" class="movie-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
